@@ -17,6 +17,28 @@ I build healthcare interoperability software: FHIR apps and services, HL7 v2 fee
 
 Imaging and ML work: [sonobox-reconstruction-lab](https://yasssssssserrr.github.io/sonobox-reconstruction-lab/) is a live demo of 3D reconstruction from robot-tracked ultrasound, and [eCTD-Module1-Checker](https://yasssssssserrr.github.io/eCTD-Module1-Checker/) compares regional eCTD Module 1 structures.
 
+## How the projects relate
+
+Mostly they are separate projects that each run on their own. The arrows show the connections that exist, and nothing else.
+
+```mermaid
+flowchart LR
+    feed["HL7 v2 and POCT lab feeds<br/>(synthetic)"] --> pipe["hl7v2-fhir-omop-pipeline"]
+    pipe --> fhir[("HAPI FHIR R4")]
+    pipe --> omop[("OMOP CDM<br/>DuckDB")]
+    tx["fhir-terminology-service<br/>ValueSet, CodeSystem, ConceptMap"]
+    pipe -. "same reviewed<br/>lab code to LOINC table" .- tx
+    val["fhir-isik-mii-validator<br/>ISiK, MII, CH IPS, CH EMR"]
+    val -. "optional --tx-server" .-> tx
+    chv["ch-ips-viewer"] -- "optional POST /api/validate" --> val
+    ckd["smart-ckd-monitor"] -- "SMART launch, CDS Hooks" --> ehr["EHR / FHIR server"]
+```
+
+- The pipeline and the terminology service share one table, copied (not linked): the terminology service serves the pipeline's reviewed mapping of local lab codes to LOINC as a ConceptMap. The pipeline does not call it.
+- The validator can check external codes against a terminology server (`--tx-server`). That is tested against a stub; it has not yet been tried together with the terminology service.
+- The Swiss viewer can send a Bundle to a validator instance and show its report.
+- `smart-ckd-monitor` and `fhir-covid19-screening-questionnaire` stand alone.
+
 ## Tools
 
 Java · Python · TypeScript · Spring Boot · HAPI FHIR · HL7 v2 · FHIR (R4, R5) · SMART on FHIR · CDS Hooks · OMOP · DICOM · Mirth Connect · Orthanc · PyTorch · scikit-learn · Docker · Maven · Gradle · GitHub Actions
