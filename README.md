@@ -35,7 +35,7 @@ flowchart LR
 ```
 
 - The pipeline and the terminology service share one table, copied (not linked): the terminology service serves the pipeline's reviewed mapping of local lab codes to LOINC as a ConceptMap. The pipeline does not call it.
-- The validator can check external codes against a terminology server (`--tx-server`). That is tested against a stub; it has not yet been tried together with the terminology service.
+- The validator can check external codes against a terminology server (`--tx-server`). It is tested against a stub in the validator's tests, and was tried once by hand with the CLI against the terminology service's sample data (not with a full release).
 - The Swiss viewer can send a Bundle to a validator instance and show its report.
 - `smart-ckd-monitor` and `fhir-covid19-screening-questionnaire` stand alone.
 
