@@ -2,7 +2,7 @@
 
 M.Sc. student in Medical Computer Science at Universität zu Lübeck (ongoing), B.Sc. Applied Computer Science from HAW Hamburg.
 
-I build healthcare interoperability software: FHIR apps and services, HL7 v2 feeds, and the German and Swiss profiles they have to conform to. The first six projects below have tests and a CI run you can open.
+I build healthcare interoperability software: FHIR apps and services, HL7 v2 feeds, and the German and Swiss profiles they have to conform to. The first nine projects below have tests and a CI run you can open.
 
 ## Projects
 
@@ -13,6 +13,9 @@ I build healthcare interoperability software: FHIR apps and services, HL7 v2 fee
 | [ch-ips-viewer](https://github.com/yasssssssserrr/ch-ips-viewer) | SMART on FHIR viewer for Swiss emergency patient summaries in German, French and Italian, where a missing section is never shown as a negative finding | TypeScript |
 | [hl7v2-fhir-omop-pipeline](https://github.com/yasssssssserrr/hl7v2-fhir-omop-pipeline) | HL7 v2 and point-of-care lab feeds from two hospitals to FHIR R4 with LOINC, then to OMOP CDM, with a data quality dashboard (synthetic data) | Java, HAPI FHIR, DuckDB |
 | [kodier-check](https://yasssssssserrr.github.io/kodier-check/) ([code](https://github.com/yasssssssserrr/kodier-check)) | ICD-10-GM and OPS 2026 code browser and a plausibility checker for § 21 KHEntgG case files, with every rule traced to the BfArM or InEK source; runs in the browser (synthetic data) | TypeScript |
+| [fhir-terminology-service](https://github.com/yasssssssserrr/fhir-terminology-service) | FHIR R4 terminology server: ValueSet $expand and $validate-code, CodeSystem $lookup, ConceptMap $translate. Ships small LOINC and ICD-10-GM samples; SNOMED CT loads from your own licensed release | Java, HAPI FHIR, Docker |
+| [fhir-bulk-export-client](https://github.com/yasssssssserrr/fhir-bulk-export-client) | SMART Backend Services authorization and a FHIR Bulk Data $export client | Java |
+| [mirth-hl7v2-to-fhir](https://github.com/yasssssssserrr/mirth-hl7v2-to-fhir) | Mirth Connect channel pack that turns HL7 v2 ADT and ORU messages received over MLLP into FHIR R4 resources on HAPI FHIR | Mirth Connect, JavaScript |
 | [fhir-covid19-screening-questionnaire](https://github.com/yasssssssserrr/fhir-covid19-screening-questionnaire) | A children's COVID-19 screening questionnaire as FHIR R5 Questionnaire, QuestionnaireResponse and Provenance signature | Java, HAPI FHIR |
 | [mirth-HL7v2-from-db](https://github.com/yasssssssserrr/mirth-HL7v2-from-db), [mirth-dicom-orthanc-roundtrip](https://github.com/yasssssssserrr/mirth-dicom-orthanc-roundtrip) | Course exercise solutions: Mirth Connect channels that build HL7 v2 from a database, and a DICOM round trip through Orthanc | Mirth Connect, Orthanc |
 
