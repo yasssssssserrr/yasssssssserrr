@@ -2,7 +2,7 @@
 
 M.Sc. student in Medical Computer Science at Universität zu Lübeck (ongoing), B.Sc. Applied Computer Science from HAW Hamburg.
 
-I build healthcare interoperability software: FHIR apps and services, HL7 v2 feeds, and the German and Swiss profiles they have to conform to. The first five projects below have tests and a CI run you can open.
+I build healthcare interoperability software: FHIR apps and services, HL7 v2 feeds, and the German and Swiss profiles they have to conform to. The first six projects below have tests and a CI run you can open.
 
 ## Projects
 
@@ -12,6 +12,7 @@ I build healthcare interoperability software: FHIR apps and services, HL7 v2 fee
 | [fhir-isik-mii-validator](https://github.com/yasssssssserrr/fhir-isik-mii-validator) | Validates FHIR R4 resources against the German ISiK and MII profiles and the Swiss CH IPS and CH EMR profiles, with a readable report | Java, HAPI FHIR |
 | [ch-ips-viewer](https://github.com/yasssssssserrr/ch-ips-viewer) | SMART on FHIR viewer for Swiss emergency patient summaries in German, French and Italian, where a missing section is never shown as a negative finding | TypeScript |
 | [hl7v2-fhir-omop-pipeline](https://github.com/yasssssssserrr/hl7v2-fhir-omop-pipeline) | HL7 v2 and point-of-care lab feeds from two hospitals to FHIR R4 with LOINC, then to OMOP CDM, with a data quality dashboard (synthetic data) | Java, HAPI FHIR, DuckDB |
+| [kodier-check](https://yasssssssserrr.github.io/kodier-check/) ([code](https://github.com/yasssssssserrr/kodier-check)) | ICD-10-GM and OPS 2026 code browser and a plausibility checker for § 21 KHEntgG case files, with every rule traced to the BfArM or InEK source; runs in the browser (synthetic data) | TypeScript |
 | [fhir-covid19-screening-questionnaire](https://github.com/yasssssssserrr/fhir-covid19-screening-questionnaire) | A children's COVID-19 screening questionnaire as FHIR R5 Questionnaire, QuestionnaireResponse and Provenance signature | Java, HAPI FHIR |
 | [mirth-HL7v2-from-db](https://github.com/yasssssssserrr/mirth-HL7v2-from-db), [mirth-dicom-orthanc-roundtrip](https://github.com/yasssssssserrr/mirth-dicom-orthanc-roundtrip) | Course exercise solutions: Mirth Connect channels that build HL7 v2 from a database, and a DICOM round trip through Orthanc | Mirth Connect, Orthanc |
 
