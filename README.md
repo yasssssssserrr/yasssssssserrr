@@ -2,7 +2,7 @@
 
 M.Sc. student in Medical Computer Science at Universität zu Lübeck (ongoing), B.Sc. Applied Computer Science from HAW Hamburg.
 
-I build healthcare interoperability software: FHIR apps and services, HL7 v2 feeds, and the German and Swiss profiles they have to conform to. The first ten projects below have tests and a CI run you can open.
+I build healthcare interoperability software: FHIR apps and services, HL7 v2 feeds, and the German and Swiss profiles they have to conform to. The first eleven projects below have tests and a CI run you can open.
 
 ## Projects
 
@@ -17,6 +17,7 @@ I build healthcare interoperability software: FHIR apps and services, HL7 v2 fee
 | [fhir-bulk-export-client](https://github.com/yasssssssserrr/fhir-bulk-export-client) | SMART Backend Services authorization and a FHIR Bulk Data $export client | Java |
 | [mirth-hl7v2-to-fhir](https://github.com/yasssssssserrr/mirth-hl7v2-to-fhir) | Mirth Connect channel pack that turns HL7 v2 ADT and ORU messages received over MLLP into FHIR R4 resources on HAPI FHIR | Mirth Connect, JavaScript |
 | [fhir-coding-mcp](https://github.com/yasssssssserrr/fhir-coding-mcp) | MCP server that lets an LLM check ICD-10-GM and LOINC codes against the terminology service above and the § 21 KHEntgG rules of kodier-check, with an evaluation of invented codes (so far run only with a mock model) | TypeScript, MCP |
+| [xai-totalsegmentator](https://yasssssssserrr.github.io/xai-totalsegmentator/) ([code](https://github.com/yasssssssserrr/xai-totalsegmentator)) | Explainability audit of the open TotalSegmentator CT model on 6 cases: Grad-CAM and Integrated Gradients checked with weight randomisation, deletion and insertion curves and an organ-distance baseline; none of the tested Grad-CAM layers explains more than where the organ is | Python, PyTorch |
 | [fhir-covid19-screening-questionnaire](https://github.com/yasssssssserrr/fhir-covid19-screening-questionnaire) | A children's COVID-19 screening questionnaire as FHIR R5 Questionnaire, QuestionnaireResponse and Provenance signature | Java, HAPI FHIR |
 | [mirth-HL7v2-from-db](https://github.com/yasssssssserrr/mirth-HL7v2-from-db), [mirth-dicom-orthanc-roundtrip](https://github.com/yasssssssserrr/mirth-dicom-orthanc-roundtrip) | Course exercise solutions: Mirth Connect channels that build HL7 v2 from a database, and a DICOM round trip through Orthanc | Mirth Connect, Orthanc |
 
